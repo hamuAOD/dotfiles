@@ -94,6 +94,10 @@ keymap.set("n", "<Leader>tfo", "<CMD>ToggleFoldLevel3<CR>", {desc = "Toggle Fold
 keymap.set("n", "<Leader>tfp", "<CMD>ToggleFoldLevel4<CR>", {desc = "Toggle Fold Level4"})
 keymap.set("n", "<Leader>tf[", "<CMD>ToggleFoldLevel5<CR>", {desc = "Toggle Fold Level5"})
 
+--- タブ幅を変更
+keymap.set('n', '<Leader>c2', '<CMD>set tabstop=2 shiftwidth=2 softtabstop=-1<CR>', {desc = "Change Tab-width -> 2"})
+keymap.set('n', '<Leader>c4', '<CMD>set tabstop=4 shiftwidth=4 softtabstop=-1<CR>', {desc = "Change Tab-width -> 4"})
+
 --- set expandtab をトグル
 keymap.set('n', '<Leader>te', '<CMD>set expandtab!<CR>', {desc = "Toggle EXPANDTAB"})
 --- set list をトグル
