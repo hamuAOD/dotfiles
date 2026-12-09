@@ -3,10 +3,11 @@ confirm-close-surface = false
 
 font-family = "Firple"
 
-# font-style = bold
+# Regular, Light, Bold, Italic
+font-style = Regular
 font-size = 13
 font-thicken = true
-font-thicken-strength = 70
+font-thicken-strength = 230
 # font-style-italic = Bold Italic
 # font-style-bold-italic = Bold Italic
 
@@ -19,7 +20,7 @@ adjust-cell-width = 3%
 adjust-cell-height = 6%
 background-opacity = 0.88
 background-blur = true
-unfocused-split-opacity = 0.6
+unfocused-split-opacity = 0.5
 unfocused-split-fill = #101010
 macos-titlebar-style = tabs
 
@@ -34,6 +35,7 @@ window-position-y = 60
 # etc
 # term = xterm-256color
 term = xterm-ghostty
+shell-integration = zsh
 shell-integration-features = sudo
 
 ### Keybind
@@ -64,6 +66,9 @@ keybind = super+left=resize_split:left,30
 keybind = super+right=resize_split:right,30
 keybind = ctrl+shift+;>e=equalize_splits
 keybind = ctrl+shift+;>z=toggle_split_zoom
+# Keybind: Pane
+keybind = ctrl+g>h=goto_split:previous
+keybind = ctrl+g>l=goto_split:next
 # Page Scroll
 keybind = ctrl+shift+u=scroll_page_fractional:-0.8
 keybind = ctrl+shift+d=scroll_page_fractional:0.8
@@ -81,6 +86,7 @@ quick-terminal-size = 800px,600px
 quick-terminal-autohide = false
 # Other
 keybind = cmd+k=clear_screen
-keybind = ctrl+shift+;>shift+f=reset_font_size
-keybind = ctrl+shift+;>r=reload_config
+keybind = ctrl+g>shift+f=reset_font_size
+keybind = ctrl+g>r=reload_config
+keybind = ctrl+g>t=prompt_tab_title
 copy-on-select = clipboard
