@@ -66,9 +66,6 @@ keybind = super+left=resize_split:left,30
 keybind = super+right=resize_split:right,30
 keybind = ctrl+shift+;>e=equalize_splits
 keybind = ctrl+shift+;>z=toggle_split_zoom
-# Keybind: Pane
-keybind = ctrl+g>h=goto_split:previous
-keybind = ctrl+g>l=goto_split:next
 # Page Scroll
 keybind = ctrl+shift+u=scroll_page_fractional:-0.8
 keybind = ctrl+shift+d=scroll_page_fractional:0.8
@@ -86,7 +83,7 @@ quick-terminal-size = 800px,600px
 quick-terminal-autohide = false
 # Other
 keybind = cmd+k=clear_screen
-keybind = ctrl+g>shift+f=reset_font_size
-keybind = ctrl+g>r=reload_config
-keybind = ctrl+g>t=prompt_tab_title
+keybind = ctrl+shift+;>shift+f=reset_font_size
+keybind = ctrl+shift+;>r=reload_config
+keybind = ctrl+shift+;>t=prompt_tab_title
 copy-on-select = clipboard
