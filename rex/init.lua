@@ -59,7 +59,7 @@ rex.bind("cmd+left", "pane.send_key", { key = "ctrl+a" })
 rex.bind("cmd+right", "pane.send_key", { key = "ctrl+e" })
 rex.bind("cmd+backspace", "pane.send_key", { key = "ctrl+u" })
 -- Page Scroll
-rex.bind("ctrl+u", "client.scroll.pages", { count = -0.8 })
-rex.bind("ctrl+d", "client.scroll.pages", { count = 0.8 })
+rex.bind("ctrl+shift+u", "client.scroll.pages", { count = -0.8 })
+rex.bind("ctrl+shift+d", "client.scroll.pages", { count = 0.8 })
 -- misc
 rex.bind("ctrl+;>,", "client.settings")
