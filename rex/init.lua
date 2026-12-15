@@ -1,3 +1,6 @@
+-- Control Host
+rex.bind("cmd+shift+q", "client.host.disconnect")
+rex.bind("cmd+shift+c", "client.host.connect")
 -- Client mode
 rex.mode("repeat", { exclusive = true })
 rex.bind("ctrl+;>q", "client.mode.enter", { name = "repeat" })
