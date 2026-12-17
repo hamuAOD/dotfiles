@@ -43,19 +43,20 @@ vim.api.nvim_create_autocmd("BufWinEnter", {
 -- Oilは現在のファイルの親ディレクトリを直接開けるため、現在は無効化。
 -- -> lazygitとかで面倒だからやっぱ有効化
 -- 必要になった場合に再検討する。
-vim.api.nvim_create_autocmd("BufEnter", {
-  callback = function()
-    if vim.bo.buftype == "" then
-      local file = vim.api.nvim_buf_get_name(0)
-      if file ~= "" then
-        local dir = vim.fn.fnamemodify(file, ":p:h")
-        if vim.fn.isdirectory(dir) == 1 then
-          vim.cmd.tcd(vim.fn.fnameescape(dir))
-        end
-      end
-    end
-  end,
-})
+-- プロジェクトとして扱う時に面倒なので無効化
+-- vim.api.nvim_create_autocmd("BufEnter", {
+--   callback = function()
+--     if vim.bo.buftype == "" then
+--       local file = vim.api.nvim_buf_get_name(0)
+--       if file ~= "" then
+--         local dir = vim.fn.fnamemodify(file, ":p:h")
+--         if vim.fn.isdirectory(dir) == 1 then
+--           vim.cmd.tcd(vim.fn.fnameescape(dir))
+--         end
+--       end
+--     end
+--   end,
+-- })
 
 --- CSV, TSVファイルのチェックボックス表示
 local csv_boolean_group =
