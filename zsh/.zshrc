@@ -11,6 +11,9 @@ case "$(uname -s)" in
     ;;
 esac
 
+##### `brew upgrade`から"audo updates"付きアプリを除外
+export HOMEBREW_NO_UPGRADE_AUTO_UPDATES_CASKS=1
+
 ### Herdr ###
 if [[ ${HERDR_ENV:-} == 1 ]]; then
   export TERM=xterm-ghostty
