@@ -1,3 +1,4 @@
+-- https://www.superlogical.com/rex/docs/reference/mac-actions
 -- Control Host
 rex.bind("cmd+shift+q", "client.host.disconnect")
 rex.bind("cmd+shift+a", "client.host.connect")
