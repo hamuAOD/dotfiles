@@ -1,6 +1,19 @@
 -- Control Host
 rex.bind("cmd+shift+q", "client.host.disconnect")
-rex.bind("cmd+shift+c", "client.host.connect")
+rex.bind("cmd+shift+a", "client.host.connect")
+-- Session Control
+rex.bind("cmd+shift+k", "session.switch")
+rex.bind("cmd+shift+f", "session.next")
+rex.bind("cmd+shift+b", "session.previous")
+-- Window
+-- rex.bind("cmd+shift+n", "client.window.new")
+-- rex.bind("cmd+ctrl+w", "client.window.close")
+-- rex.bind("cmd+ctrl+f", "client.window.fullscreen.toggle")
+-- rex.bind("cmd+w", "client.close")
+-- App
+-- rex.bind("cmd+shift+p", "client.palette.toggle")
+-- rex.bind("cmd+,", "client.settings")
+-- rex.bind("cmd+shift+,", "client.diagnostics")
 -- Client mode
 rex.mode("repeat", { exclusive = true })
 rex.bind("ctrl+;>q", "client.mode.enter", { name = "repeat" })
@@ -49,14 +62,19 @@ rex.bind("ctrl+shift+l", "pane.resize", { amount = 2, direction = "right" })
 -- Reload Config
 rex.bind("ctrl+shift+;>shift+r", "client.config.reload")
 rex.bind("cmd+shift+r", "client.config.reload")
--- Copy Mode
+-- Copy Mode | shift+cmd+c
 rex.bind("cmd+i", "pane.copy_mode.enter")
 rex.bind("ctrl+;>i", "pane.copy_mode.enter")
 rex.bind("ctrl+;>[", "pane.copy_mode.enter")
 -- Font Size
-rex.bind("cmd+shift+=", "client.font.increase")
-rex.bind("cmd+-", "client.font.decrease")
-rex.bind("cmd+0", "client.font.reset")
+-- rex.bind("cmd+shift+=", "client.font.increase")
+-- rex.bind("cmd+=", "client.font.increase")
+-- rex.bind("cmd+-", "client.font.decrease")
+-- rex.bind("cmd+0", "client.font.reset")
+-- View
+-- rex.bind("cmd+/", "client.sidebar.toggle")
+-- rex.bind("cmd+,", "client.sidebar.activity.toggle")
+-- rex.bind("cmd+shift+s", "client.tab_style.toggle")
 -- Key fix
 rex.bind("cmd+left", "pane.send_key", { key = "ctrl+a" })
 rex.bind("cmd+right", "pane.send_key", { key = "ctrl+e" })
@@ -66,3 +84,4 @@ rex.bind("ctrl+shift+u", "client.scroll.pages", { count = -0.8 })
 rex.bind("ctrl+shift+d", "client.scroll.pages", { count = 0.8 })
 -- misc
 rex.bind("ctrl+;>,", "client.settings")
+rex.bind("cmd+k", "client.scroll.lines", { count = -1 })
