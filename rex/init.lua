@@ -66,7 +66,7 @@ rex.bind("ctrl+shift+j", "pane.resize", { amount = 2, direction = "down" })
 rex.bind("ctrl+shift+k", "pane.resize", { amount = 2, direction = "up" })
 rex.bind("ctrl+shift+l", "pane.resize", { amount = 2, direction = "right" })
 -- Reload Config
-rex.bind("ctrl+shift+;>shift+r", "client.config.reload")
+rex.bind("ctrl+;>shift+r", "client.config.reload")
 rex.bind("cmd+shift+r", "client.config.reload")
 -- Copy Mode | shift+cmd+c
 rex.bind("cmd+i", "pane.copy_mode.enter")
