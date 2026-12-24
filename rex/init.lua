@@ -1,11 +1,16 @@
 -- https://www.superlogical.com/rex/docs/reference/mac-actions
 -- Control Host
 rex.bind("cmd+shift+q", "client.host.disconnect")
-rex.bind("cmd+shift+a", "client.host.connect")
+rex.bind("cmd+shift+c", "client.host.connect")
+rex.bind("ctrl+;>shift+q", "client.host.disconnect")
+rex.bind("ctrl+;>shift+c", "client.host.connect")
 -- Session Control
 rex.bind("cmd+shift+k", "session.switch")
 rex.bind("cmd+shift+f", "session.next")
 rex.bind("cmd+shift+b", "session.previous")
+rex.bind("ctrl+;>shift+k", "session.switch")
+rex.bind("ctrl+;>shift+f", "session.next")
+rex.bind("ctrl+;>shift+b", "session.previous")
 -- Window
 -- rex.bind("cmd+shift+n", "client.window.new")
 -- rex.bind("cmd+ctrl+w", "client.window.close")
